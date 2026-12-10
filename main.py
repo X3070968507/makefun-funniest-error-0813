@@ -3,7 +3,7 @@
 
 import os
 
-ENTRY = "ERROR 0x2BAG: Grocery bag handle failed at maximum distance from car; eggs have deployed to pavement."
+ENTRY = "ERROR 0x2BAG-FAIL: Grocery bag handle surrendered at maximum distance from car; eggs have executed an emergency pavement landing."
 
 
 def main() -> None:
